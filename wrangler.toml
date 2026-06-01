@@ -1,0 +1,12 @@
+name = "clsworks-notify"
+main = "worker.js"
+compatibility_date = "2026-06-01"
+account_id = "ef3892959c702dc7347bc4554d3d4258"
+workers_dev = false
+
+routes = [
+  { pattern = "notify.clsworks.com", zone_id = "e8ab2f7aa2472d52007d13b807ab9c5b" },
+  { pattern = "notify.clsworks.com/*", zone_id = "e8ab2f7aa2472d52007d13b807ab9c5b" }
+]
+
+# Old worker "gmpi-notify" can be deleted from Cloudflare dashboard
